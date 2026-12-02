@@ -1,0 +1,1 @@
+.vg-vault-liquid{transition:transform 1.6s cubic-bezier(.22,1,.36,1)}.vg-vault-wave{animation:vg-vault-wave 6s linear infinite}@keyframes vg-vault-wave{0%{transform:translateX(0)}to{transform:translateX(-40px)}}html[data-motion=off] .vg-vault-wave{animation:none}@media (prefers-reduced-motion:reduce){.vg-vault-wave{animation:none}.vg-vault-liquid{transition:none}}
