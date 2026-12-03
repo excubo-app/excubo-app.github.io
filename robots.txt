@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://excubo-app.github.io/sitemap.xml
